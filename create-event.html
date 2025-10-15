@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evently - Create Event</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-content">
+    <h1 class="logo">Evently</h1>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="login.html" class="nav-link">Login</a>
+      <a href="register.html" class="nav-link">Register</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="create-event.html" class="nav-link active">Create Event</a> <!-- CHANGED -->
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container create-form">
+    <h2>Create a New Event</h2>
+    <form class="form-card">
+      <label>Event Title</label>
+      <input type="text" required placeholder="Enter event name">
+
+      <label>Date</label>
+      <input type="date" required>
+
+      <label>Time</label>
+      <input type="time" required>
+
+      <label>Event Description</label>
+      <textarea rows="4" placeholder="Write about your event..."></textarea>
+
+      <button type="submit" class="btn btn-primary">Create Event</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2025 Evently. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
